@@ -1,1 +1,1 @@
-# AlgorytmEuklidesa
+# NWD-Konsola
